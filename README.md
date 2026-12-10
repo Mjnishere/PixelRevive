@@ -1,6 +1,5 @@
 # PixelRevive: Diffusion-Based Image Restoration on DIV2K
 
-> **Temporary README.** This page will be expanded after the project review. The full write-up is in [`docs/TECHNICAL_REPORT.md`](docs/TECHNICAL_REPORT.md).
 
 PixelRevive restores photos damaged by **blur, noise and JPEG compression at the same time**. The final model, **F1**, is a hybrid residual-diffusion network: a fast regression model makes a first estimate, and a small diffusion model adds the missing detail in only 4 sampling steps.
 
