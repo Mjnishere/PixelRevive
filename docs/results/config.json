@@ -1,0 +1,139 @@
+{
+  "fast_mode": false,
+  "seed": 42,
+  "train_url": "http://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_train_HR.zip",
+  "valid_url": "http://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_valid_HR.zip",
+  "n_train": 750,
+  "n_val": 50,
+  "n_test": 100,
+  "min_side": 256,
+  "patch_store": 192,
+  "patches_per_image": 16,
+  "crop": 128,
+  "blur_range": [
+    0.2,
+    1.6
+  ],
+  "noise_range": [
+    1.0,
+    25.0
+  ],
+  "jpeg_range": [
+    55,
+    95
+  ],
+  "p_skip": 0.1,
+  "eval_presets": {
+    "blur_only": {
+      "blur": 1.0,
+      "noise": 0.0,
+      "jpeg": 0
+    },
+    "noise_only": {
+      "blur": 0.0,
+      "noise": 12.0,
+      "jpeg": 0
+    },
+    "jpeg_only": {
+      "blur": 0.0,
+      "noise": 0.0,
+      "jpeg": 75
+    },
+    "moderate": {
+      "blur": 0.8,
+      "noise": 10.0,
+      "jpeg": 80
+    },
+    "medium": {
+      "blur": 1.0,
+      "noise": 12.0,
+      "jpeg": 75
+    },
+    "harsh": {
+      "blur": 1.0,
+      "noise": 15.0,
+      "jpeg": 75
+    }
+  },
+  "kpi_preset": "medium",
+  "stress_preset": "harsh",
+  "batch_size": 32,
+  "num_workers": 0,
+  "budgets": {
+    "R0": {
+      "steps": 4000,
+      "minutes": 5.0,
+      "lr": 0.0003
+    },
+    "B0": {
+      "steps": 6000,
+      "minutes": 7.0,
+      "lr": 0.0002
+    },
+    "F1": {
+      "steps": 7000,
+      "minutes": 10.0,
+      "lr": 0.0002
+    },
+    "ABL": {
+      "steps": 2500,
+      "minutes": 3.0,
+      "lr": 0.0002
+    },
+    "F1FT": {
+      "steps": 3000,
+      "minutes": 12.0,
+      "lr": 0.0001
+    }
+  },
+  "lpips_weight": 0.1,
+  "ssim_weight": 0.2,
+  "ft_batch_size": 16,
+  "ft_stage1_lr_mult": 0.2,
+  "ema_decay": 0.999,
+  "grad_clip": 1.0,
+  "weight_decay": 0.0001,
+  "ckpt_every_min": 2.0,
+  "val_every": 500,
+  "amp": true,
+  "T": 1000,
+  "b0_steps": 25,
+  "f1_steps": 4,
+  "f1_temperatures": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "ablation_steps": [
+    4,
+    8,
+    15,
+    25
+  ],
+  "width": 48,
+  "tile": 256,
+  "tile_overlap": 32,
+  "tile_batch": 8,
+  "eval_crop": 0,
+  "val_crop": 256,
+  "abl_subset": 20,
+  "abl_crop": 512,
+  "noise_sweep": [
+    5,
+    10,
+    15,
+    25,
+    35,
+    50
+  ],
+  "kpi": {
+    "psnr": 28.0,
+    "ssim": 0.85,
+    "lpips": 0.2,
+    "latency_reduction": 0.1,
+    "psnr_gain": 1.0
+  },
+  "wandb_project": "i10-diffusion-restoration"
+}

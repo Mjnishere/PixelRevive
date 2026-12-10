@@ -1,0 +1,28 @@
+# I10 Diffusion-Based Image Restoration on DIV2K
+# Tested with Python 3.10.11 on Windows 11 (NVIDIA RTX 5060 Ti, CUDA 12.8).
+#
+# PyTorch with CUDA: install torch/torchvision first from the official index that matches your GPU, e.g.
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+# then: pip install -r requirements.txt
+# CPU-only machines (demo only) can use the default PyPI build of torch.
+
+torch>=2.4
+torchvision>=0.19
+timm==1.0.31
+numpy==2.2.6
+pandas==2.3.3
+opencv-python-headless==5.1.0.95
+albumentations==2.0.8
+lpips==0.1.4
+matplotlib==3.10.0
+tqdm==4.67.3
+pillow==11.3.0
+requests
+gradio>=4.44,<6
+
+# Notebook runtime
+jupyter
+ipykernel
+
+# Optional: experiment tracking (runs offline if not logged in)
+wandb

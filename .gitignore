@@ -22,6 +22,8 @@ __pycache__/
 # ── Editor and OS files ──
 .vscode/
 .idea/
+.github/modernize/
+.claude/
 .DS_Store
 Thumbs.db
 desktop.ini

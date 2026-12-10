@@ -1,0 +1,7 @@
+KPI,target,F1 result,pass
+PSNR (RGB),≥ 28.0 dB,30.05 dB,PASS
+SSIM (RGB),≥ 0.85,0.8514,PASS
+LPIPS (AlexNet),≤ 0.2,0.1445,PASS
+Latency reduction vs B0,≥ 10%,77.0%,PASS
+PSNR gain vs B0,≥ 1.0 dB,+10.89 dB,PASS
+Efficiency KPI (either of the two above),one of them,,PASS
